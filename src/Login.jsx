@@ -17,8 +17,17 @@ function Login() {
 
 
       <label>Email:</label>
-      <input type="email" {...register("email", { required: true })} />
-      {errors.email && <span>Email is required</span>}
+      <input
+        type="email"
+        {...register("email", {
+          required: "Email is required",
+          pattern: {
+            value: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/i,
+            message: "Invalid email format (must contain @ and .extension)",
+          },
+        })}
+      />
+      {errors.email && <span>{errors.email.message}</span>}
 
 
 
