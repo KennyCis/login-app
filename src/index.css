@@ -1,0 +1,77 @@
+
+body {
+  background: #101010;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+
+.container {
+  width: 350px;
+}
+
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  background: transparent;
+  border: 1px solid #555;
+  color: white;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #fff;
+  color: #000;
+}
+
+
+.form {
+  background: #181818;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  background: #282828;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+
+span {
+  display: block;
+  color: tomato;
+  font-size: 12px;
+}
